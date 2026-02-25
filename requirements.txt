@@ -1,0 +1,6 @@
+moviepy
+Pillow
+requests
+gtts
+instagrapi
+python-dotenv
